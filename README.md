@@ -1,39 +1,30 @@
-
 # SystemWatch
 
-A Python-based System and Network Health Monitoring Dashboard.
+A Python-based System and Network Health Monitor.
 
 ## Features
 - CPU usage monitoring
 - RAM usage monitoring
 - Disk usage monitoring
-- Network data monitoring
+- Network data tracking
 - System uptime monitoring
 
-## Technologies Used
+## Technologies
 - Python
 - Flask
-- psutil
+- Psutil
 - HTML
 - CSS
 - JavaScript
 
-## How to Run
+## Installation
 
-1. Clone this repository.
-2. Create a virtual environment.
-3. Install dependencies:
+Install dependencies:
 
-   pip install -r requirements.txt
+pip install -r requirements.txt
 
-4. Run:
+Run the application:
 
-   python app.py
+python app.py
 
-5. Open http://127.0.0.1:5000/
-
-## Future Improvements
-- Historical monitoring graphs
-- System health alerts
-- Multiple server monitoring
-- Cloud monitoring
+Open http://127.0.0.1:5000 in your browser.
